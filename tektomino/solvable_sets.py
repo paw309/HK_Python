@@ -222,7 +222,7 @@ def enumerate_order(n, workers=None):
     }
 
 if __name__ == "__main__":
-    for order in (4, 5, 6, 7):
+    for order in (5, 6):
         data = enumerate_order(order)
         with open(f"polyomino_{order}x{order}_tilings.json", "w") as f:
             json.dump(data, f, indent=2)
